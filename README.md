@@ -1,16 +1,14 @@
-# React + Vite
+# Reusable EVM dApp Starter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This template provides a minimal, reusable EVM dApp starter built with React 19, Vite 7, and Ethers.js v6. It offers a fast, ready-to-go foundation for building Ethereum and EVM-compatible decentralized applications.
 
-Currently, two official plugins are available:
+Features:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Wallet connect: Easily connect MetaMask to your dApp.
+- Live chain handling: UI updates instantly when the user switches networks.
+- Pre-wired contract instance: Includes an example smart contract setup using Ethers.js v6. Keep the default ABI and address for quick testing, or swap them out to build new features.
+- Clean React context: Centralized state management for wallet, contract, and chain info.
+- Vite scripts: Optimized development and build workflows for fast prototyping.
 
-## React Compiler
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Note: To use your own smart contract, replace the default contract address and ABI in the configuration with your own. This allows you to connect the template to any EVM-compatible contract quickly.
